@@ -16,7 +16,7 @@ export default function handler(req, res) {
       console.log("⚠️ Received an empty or missing payload packet.");
       return res.status(400).json({ error: "Missing image string" });
     }
-
+    
     // Capture and log internal payload diagnostics right to the cloud console
     console.log("=========================================");
     console.log(`📸 SUCCESS: New Image Packet Caught!`);
